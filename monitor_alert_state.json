@@ -1,18 +1,14 @@
 {
-  "status": "stale",
-  "checked_at_epoch": 1796426493,
-  "health_age_seconds": 23072,
-  "perpetual_age_seconds": 22917,
-  "failed_components": [
-    "ordinary_monitor",
-    "perpetual_shadow"
-  ],
+  "status": "degraded",
+  "checked_at_epoch": 1796428556,
+  "health_age_seconds": 156,
+  "perpetual_age_seconds": 21,
+  "failed_components": [],
   "advisory_components": [
     "scan_status"
   ],
-  "ordinary_state": "heartbeat_stale",
+  "ordinary_state": "signals_expired_before_dispatch",
   "ordinary_reasons": [
-    "heartbeat_stale",
     "signals_expired_before_dispatch"
   ],
   "risk_tier_status": "healthy",

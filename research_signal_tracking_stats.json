@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04 16:57:05",
-  "total_signals": 96,
-  "pending_signals": 1,
+  "generated_at": "2026-12-04 23:53:21",
+  "total_signals": 98,
+  "pending_signals": 3,
   "horizons": {
     "24h": {
       "observed": 95,
@@ -94,7 +94,7 @@
       }
     },
     "BTCUSDT": {
-      "signals": 8,
+      "signals": 9,
       "24h": {
         "observed": 8,
         "wins": 5,
@@ -128,7 +128,7 @@
       }
     },
     "BNBUSDT": {
-      "signals": 8,
+      "signals": 9,
       "24h": {
         "observed": 8,
         "wins": 3,

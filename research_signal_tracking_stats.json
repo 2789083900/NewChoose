@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04 07:51:25",
-  "total_signals": 95,
-  "pending_signals": 0,
+  "generated_at": "2026-12-04 16:57:05",
+  "total_signals": 96,
+  "pending_signals": 1,
   "horizons": {
     "24h": {
       "observed": 95,
@@ -179,7 +179,7 @@
       }
     },
     "XRPUSDT": {
-      "signals": 10,
+      "signals": 11,
       "24h": {
         "observed": 10,
         "wins": 5,

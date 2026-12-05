@@ -365,11 +365,11 @@
       "quantity": 8759.076390298245
     }
   ],
-  "BTCUSDT|4h|turtle|system1": "short",
+  "BTCUSDT|4h|turtle|system1": "none",
   "ETHUSDT|4h|turtle|system1": "none",
   "SOLUSDT|4h|turtle|system1": "none",
-  "BNBUSDT|4h|turtle|system1": "short",
-  "XRPUSDT|4h|turtle|system1": "short",
+  "BNBUSDT|4h|turtle|system1": "none",
+  "XRPUSDT|4h|turtle|system1": "none",
   "ADAUSDT|4h|turtle|system1": "none",
   "DOGEUSDT|4h|turtle|system1": "none",
   "LINKUSDT|4h|turtle|system1": "none",

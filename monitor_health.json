@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-05 07:37:58",
+  "updated_at": "2026-12-05 17:09:28",
   "scan": {
-    "run_id": "6ba29fcd9347",
+    "run_id": "8d80d7db4b5c",
     "expected_markets": 11,
     "configured_markets": 12,
     "disabled_markets": 1,
@@ -15,53 +15,17 @@
     "failed_markets": 0,
     "coverage_pct": 100.0,
     "minimum_coverage_pct": 80.0,
-    "latest_bar_time": 1796428800000,
+    "latest_bar_time": 1796472000000,
     "freshness_schema_version": 2,
     "market_freshness": [
       {
-        "symbol": "LINKUSDT",
-        "interval": "4h",
-        "bar_open_epoch_ms": 1796428800000,
-        "interval_ms": 14400000,
-        "scope": "formal_spot",
-        "bar_close_epoch_ms": 1796443200000,
-        "age_since_close_minutes": 217.9,
-        "missing_closed_bars": 0,
-        "closed_bar_overdue_minutes": 0.0,
-        "status": "fresh"
-      },
-      {
-        "symbol": "ADAUSDT",
-        "interval": "4h",
-        "bar_open_epoch_ms": 1796428800000,
-        "interval_ms": 14400000,
-        "scope": "formal_spot",
-        "bar_close_epoch_ms": 1796443200000,
-        "age_since_close_minutes": 217.9,
-        "missing_closed_bars": 0,
-        "closed_bar_overdue_minutes": 0.0,
-        "status": "fresh"
-      },
-      {
         "symbol": "ETHUSDT",
         "interval": "4h",
-        "bar_open_epoch_ms": 1796428800000,
+        "bar_open_epoch_ms": 1796472000000,
         "interval_ms": 14400000,
         "scope": "formal_spot",
-        "bar_close_epoch_ms": 1796443200000,
-        "age_since_close_minutes": 217.9,
-        "missing_closed_bars": 0,
-        "closed_bar_overdue_minutes": 0.0,
-        "status": "fresh"
-      },
-      {
-        "symbol": "XRPUSDT",
-        "interval": "4h",
-        "bar_open_epoch_ms": 1796428800000,
-        "interval_ms": 14400000,
-        "scope": "formal_spot",
-        "bar_close_epoch_ms": 1796443200000,
-        "age_since_close_minutes": 217.9,
+        "bar_close_epoch_ms": 1796486400000,
+        "age_since_close_minutes": 69.5,
         "missing_closed_bars": 0,
         "closed_bar_overdue_minutes": 0.0,
         "status": "fresh"
@@ -69,23 +33,11 @@
       {
         "symbol": "BNBUSDT",
         "interval": "4h",
-        "bar_open_epoch_ms": 1796428800000,
+        "bar_open_epoch_ms": 1796472000000,
         "interval_ms": 14400000,
         "scope": "formal_spot",
-        "bar_close_epoch_ms": 1796443200000,
-        "age_since_close_minutes": 217.9,
-        "missing_closed_bars": 0,
-        "closed_bar_overdue_minutes": 0.0,
-        "status": "fresh"
-      },
-      {
-        "symbol": "BTCUSDT",
-        "interval": "4h",
-        "bar_open_epoch_ms": 1796428800000,
-        "interval_ms": 14400000,
-        "scope": "formal_spot",
-        "bar_close_epoch_ms": 1796443200000,
-        "age_since_close_minutes": 217.9,
+        "bar_close_epoch_ms": 1796486400000,
+        "age_since_close_minutes": 69.5,
         "missing_closed_bars": 0,
         "closed_bar_overdue_minutes": 0.0,
         "status": "fresh"
@@ -93,11 +45,23 @@
       {
         "symbol": "SUIUSDT",
         "interval": "4h",
-        "bar_open_epoch_ms": 1796428800000,
+        "bar_open_epoch_ms": 1796472000000,
         "interval_ms": 14400000,
         "scope": "formal_spot",
-        "bar_close_epoch_ms": 1796443200000,
-        "age_since_close_minutes": 217.9,
+        "bar_close_epoch_ms": 1796486400000,
+        "age_since_close_minutes": 69.5,
+        "missing_closed_bars": 0,
+        "closed_bar_overdue_minutes": 0.0,
+        "status": "fresh"
+      },
+      {
+        "symbol": "XRPUSDT",
+        "interval": "4h",
+        "bar_open_epoch_ms": 1796472000000,
+        "interval_ms": 14400000,
+        "scope": "formal_spot",
+        "bar_close_epoch_ms": 1796486400000,
+        "age_since_close_minutes": 69.5,
         "missing_closed_bars": 0,
         "closed_bar_overdue_minutes": 0.0,
         "status": "fresh"
@@ -105,11 +69,47 @@
       {
         "symbol": "AVAXUSDT",
         "interval": "4h",
-        "bar_open_epoch_ms": 1796428800000,
+        "bar_open_epoch_ms": 1796472000000,
         "interval_ms": 14400000,
         "scope": "formal_spot",
-        "bar_close_epoch_ms": 1796443200000,
-        "age_since_close_minutes": 217.9,
+        "bar_close_epoch_ms": 1796486400000,
+        "age_since_close_minutes": 69.5,
+        "missing_closed_bars": 0,
+        "closed_bar_overdue_minutes": 0.0,
+        "status": "fresh"
+      },
+      {
+        "symbol": "ADAUSDT",
+        "interval": "4h",
+        "bar_open_epoch_ms": 1796472000000,
+        "interval_ms": 14400000,
+        "scope": "formal_spot",
+        "bar_close_epoch_ms": 1796486400000,
+        "age_since_close_minutes": 69.5,
+        "missing_closed_bars": 0,
+        "closed_bar_overdue_minutes": 0.0,
+        "status": "fresh"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "4h",
+        "bar_open_epoch_ms": 1796472000000,
+        "interval_ms": 14400000,
+        "scope": "formal_spot",
+        "bar_close_epoch_ms": 1796486400000,
+        "age_since_close_minutes": 69.5,
+        "missing_closed_bars": 0,
+        "closed_bar_overdue_minutes": 0.0,
+        "status": "fresh"
+      },
+      {
+        "symbol": "LINKUSDT",
+        "interval": "4h",
+        "bar_open_epoch_ms": 1796472000000,
+        "interval_ms": 14400000,
+        "scope": "formal_spot",
+        "bar_close_epoch_ms": 1796486400000,
+        "age_since_close_minutes": 69.5,
         "missing_closed_bars": 0,
         "closed_bar_overdue_minutes": 0.0,
         "status": "fresh"
@@ -117,11 +117,11 @@
       {
         "symbol": "SOLUSDT",
         "interval": "4h",
-        "bar_open_epoch_ms": 1796428800000,
+        "bar_open_epoch_ms": 1796472000000,
         "interval_ms": 14400000,
         "scope": "formal_spot",
-        "bar_close_epoch_ms": 1796443200000,
-        "age_since_close_minutes": 217.9,
+        "bar_close_epoch_ms": 1796486400000,
+        "age_since_close_minutes": 69.5,
         "missing_closed_bars": 0,
         "closed_bar_overdue_minutes": 0.0,
         "status": "fresh"
@@ -129,11 +129,11 @@
       {
         "symbol": "DOGEUSDT",
         "interval": "4h",
-        "bar_open_epoch_ms": 1796428800000,
+        "bar_open_epoch_ms": 1796472000000,
         "interval_ms": 14400000,
         "scope": "formal_spot",
-        "bar_close_epoch_ms": 1796443200000,
-        "age_since_close_minutes": 217.9,
+        "bar_close_epoch_ms": 1796486400000,
+        "age_since_close_minutes": 69.5,
         "missing_closed_bars": 0,
         "closed_bar_overdue_minutes": 0.0,
         "status": "fresh"
@@ -141,11 +141,11 @@
       {
         "symbol": "PEPEUSDT",
         "interval": "4h",
-        "bar_open_epoch_ms": 1796428800000,
+        "bar_open_epoch_ms": 1796472000000,
         "interval_ms": 14400000,
         "scope": "formal_spot",
-        "bar_close_epoch_ms": 1796443200000,
-        "age_since_close_minutes": 217.9,
+        "bar_close_epoch_ms": 1796486400000,
+        "age_since_close_minutes": 69.5,
         "missing_closed_bars": 0,
         "closed_bar_overdue_minutes": 0.0,
         "status": "fresh"
@@ -153,11 +153,11 @@
     ],
     "data_freshness_status": "fresh",
     "data_lag_basis": "max_age_since_confirmed_bar_close; not transport_delay",
-    "data_lag_minutes": 217.9,
+    "data_lag_minutes": 69.5,
     "max_closed_bar_overdue_minutes": 0.0,
-    "data_reference_close_epoch_ms": 1796443200000,
+    "data_reference_close_epoch_ms": 1796486400000,
     "data_freshness_scope": "formal_spot_scan",
-    "candidate_signals": 0,
+    "candidate_signals": 6,
     "capacity_rejected": 0,
     "providers": [
       "binance-history"
@@ -165,12 +165,12 @@
     "failures": []
   },
   "push": {
-    "attempted": 1,
+    "attempted": 2,
     "failed": 0,
     "failures": []
   },
-  "status": "ok",
-  "updated_at_epoch": 1796456278,
+  "status": "degraded",
+  "updated_at_epoch": 1796490568,
   "portfolio": {
     "open_trades": 0,
     "awaiting_fill": 0,
@@ -250,10 +250,12 @@
   },
   "notification_summary": {
     "round_failed": 0,
-    "expired_signals": 0,
+    "expired_signals": 4,
     "expired_notifications": 0,
-    "channel_attempts": 1,
+    "channel_attempts": 2,
     "channel_failures": 0
   },
-  "health_reasons": []
+  "health_reasons": [
+    "signals_expired_before_dispatch"
+  ]
 }

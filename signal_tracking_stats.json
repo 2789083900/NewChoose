@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-05 17:09:33",
+  "generated_at": "2026-12-05 23:15:18",
   "total_signals": 59,
   "pending_signals": 6,
   "horizons": {
     "24h": {
-      "observed": 54,
-      "wins": 27,
+      "observed": 57,
+      "wins": 30,
       "losses": 27,
       "flats": 0,
-      "win_rate": 50.0,
-      "avg_return_pct": 0.014,
-      "avg_mfe_pct": 4.351,
-      "avg_mae_pct": -2.873
+      "win_rate": 52.63,
+      "avg_return_pct": 0.599,
+      "avg_mfe_pct": 5.004,
+      "avg_mae_pct": -2.742
     },
     "48h": {
       "observed": 53,
@@ -28,11 +28,11 @@
     "BNBUSDT": {
       "signals": 8,
       "24h": {
-        "observed": 7,
-        "wins": 4,
+        "observed": 8,
+        "wins": 5,
         "losses": 3,
-        "win_rate": 57.14,
-        "avg_return_pct": 0.699
+        "win_rate": 62.5,
+        "avg_return_pct": 2.169
       },
       "48h": {
         "observed": 7,
@@ -45,11 +45,11 @@
     "BTCUSDT": {
       "signals": 9,
       "24h": {
-        "observed": 8,
-        "wins": 4,
+        "observed": 9,
+        "wins": 5,
         "losses": 4,
-        "win_rate": 50.0,
-        "avg_return_pct": 0.192
+        "win_rate": 55.56,
+        "avg_return_pct": 1.44
       },
       "48h": {
         "observed": 8,
@@ -79,11 +79,11 @@
     "SOLUSDT": {
       "signals": 7,
       "24h": {
-        "observed": 6,
-        "wins": 4,
+        "observed": 7,
+        "wins": 5,
         "losses": 2,
-        "win_rate": 66.67,
-        "avg_return_pct": -0.464
+        "win_rate": 71.43,
+        "avg_return_pct": 0.959
       },
       "48h": {
         "observed": 6,

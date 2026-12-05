@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-05 17:09:33",
+  "generated_at": "2026-12-05 23:15:18",
   "total_signals": 100,
   "pending_signals": 5,
   "horizons": {
     "24h": {
-      "observed": 96,
-      "wins": 45,
+      "observed": 98,
+      "wins": 47,
       "losses": 51,
       "flats": 0,
-      "win_rate": 46.88,
-      "avg_return_pct": -0.296,
-      "avg_mfe_pct": 4.307,
-      "avg_mae_pct": -3.452
+      "win_rate": 47.96,
+      "avg_return_pct": -0.047,
+      "avg_mfe_pct": 4.564,
+      "avg_mae_pct": -3.387
     },
     "48h": {
       "observed": 95,
@@ -96,11 +96,11 @@
     "BTCUSDT": {
       "signals": 9,
       "24h": {
-        "observed": 8,
-        "wins": 5,
+        "observed": 9,
+        "wins": 6,
         "losses": 3,
-        "win_rate": 62.5,
-        "avg_return_pct": 0.604
+        "win_rate": 66.67,
+        "avg_return_pct": 1.806
       },
       "48h": {
         "observed": 8,
@@ -130,11 +130,11 @@
     "BNBUSDT": {
       "signals": 9,
       "24h": {
-        "observed": 8,
-        "wins": 3,
+        "observed": 9,
+        "wins": 4,
         "losses": 5,
-        "win_rate": 37.5,
-        "avg_return_pct": -0.002
+        "win_rate": 44.44,
+        "avg_return_pct": 1.382
       },
       "48h": {
         "observed": 8,

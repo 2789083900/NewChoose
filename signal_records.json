@@ -4669,7 +4669,7 @@
     },
     "notification_status": "expired",
     "notification_event_id": null,
-    "status": "diagnostic_expired",
+    "status": "complete",
     "horizons": {
       "24h": {
         "entry_price": 0.8025,
@@ -4683,7 +4683,18 @@
         "observed_at": "2026-12-05 17:09:31",
         "provider": "okx"
       },
-      "48h": null
+      "48h": {
+        "entry_price": 0.8025,
+        "entry_model": "next_bar_open",
+        "mfe_pct": 19.502,
+        "mae_pct": -1.047,
+        "final_return_pct": 3.016,
+        "final_price": 0.7783,
+        "outcome": "WIN",
+        "observed_until": 1796572800000,
+        "observed_at": "2026-12-06 17:03:45",
+        "provider": "okx"
+      }
     }
   },
   {
@@ -4987,7 +4998,18 @@
     "notification_event_id": null,
     "status": "diagnostic_expired",
     "horizons": {
-      "24h": null,
+      "24h": {
+        "entry_price": 0.04229,
+        "entry_model": "next_bar_open",
+        "mfe_pct": 1.395,
+        "mae_pct": -18.066,
+        "final_return_pct": -16.056,
+        "final_price": 0.04908,
+        "outcome": "LOSS",
+        "observed_until": 1796572800000,
+        "observed_at": "2026-12-06 17:03:45",
+        "provider": "okx"
+      },
       "48h": null
     }
   },
@@ -5055,7 +5077,18 @@
     "notification_event_id": null,
     "status": "diagnostic_expired",
     "horizons": {
-      "24h": null,
+      "24h": {
+        "entry_price": 1287.91,
+        "entry_model": "next_bar_open",
+        "mfe_pct": 1.193,
+        "mae_pct": -12.91,
+        "final_return_pct": -11.52,
+        "final_price": 1436.28,
+        "outcome": "LOSS",
+        "observed_until": 1796572800000,
+        "observed_at": "2026-12-06 17:03:45",
+        "provider": "okx"
+      },
       "48h": null
     }
   }

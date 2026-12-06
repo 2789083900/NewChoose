@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-06 07:25:10",
+  "generated_at": "2026-12-06 17:03:47",
   "total_signals": 59,
-  "pending_signals": 6,
+  "pending_signals": 5,
   "horizons": {
     "24h": {
-      "observed": 57,
+      "observed": 59,
       "wins": 30,
-      "losses": 27,
+      "losses": 29,
       "flats": 0,
-      "win_rate": 52.63,
-      "avg_return_pct": 0.599,
-      "avg_mfe_pct": 5.004,
-      "avg_mae_pct": -2.742
+      "win_rate": 50.85,
+      "avg_return_pct": 0.111,
+      "avg_mfe_pct": 4.879,
+      "avg_mae_pct": -3.174
     },
     "48h": {
-      "observed": 53,
-      "wins": 31,
+      "observed": 54,
+      "wins": 32,
       "losses": 22,
       "flats": 0,
-      "win_rate": 58.49,
-      "avg_return_pct": 0.602,
-      "avg_mfe_pct": 5.753,
-      "avg_mae_pct": -3.81
+      "win_rate": 59.26,
+      "avg_return_pct": 0.647,
+      "avg_mfe_pct": 6.008,
+      "avg_mae_pct": -3.759
     }
   },
   "by_symbol": {
@@ -113,11 +113,11 @@
     "ETHUSDT": {
       "signals": 8,
       "24h": {
-        "observed": 7,
+        "observed": 8,
         "wins": 3,
-        "losses": 4,
-        "win_rate": 42.86,
-        "avg_return_pct": -1.154
+        "losses": 5,
+        "win_rate": 37.5,
+        "avg_return_pct": -2.449
       },
       "48h": {
         "observed": 7,
@@ -181,11 +181,11 @@
     "DOGEUSDT": {
       "signals": 6,
       "24h": {
-        "observed": 5,
+        "observed": 6,
         "wins": 3,
-        "losses": 2,
-        "win_rate": 60.0,
-        "avg_return_pct": 0.052
+        "losses": 3,
+        "win_rate": 50.0,
+        "avg_return_pct": -2.632
       },
       "48h": {
         "observed": 5,
@@ -205,11 +205,11 @@
         "avg_return_pct": 1.421
       },
       "48h": {
-        "observed": 4,
-        "wins": 2,
+        "observed": 5,
+        "wins": 3,
         "losses": 2,
-        "win_rate": 50.0,
-        "avg_return_pct": 0.34
+        "win_rate": 60.0,
+        "avg_return_pct": 0.875
       }
     }
   }

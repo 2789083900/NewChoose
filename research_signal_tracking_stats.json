@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-06 07:25:10",
+  "generated_at": "2026-12-06 17:03:47",
   "total_signals": 100,
-  "pending_signals": 5,
+  "pending_signals": 4,
   "horizons": {
     "24h": {
-      "observed": 98,
+      "observed": 100,
       "wins": 47,
-      "losses": 51,
+      "losses": 53,
       "flats": 0,
-      "win_rate": 47.96,
-      "avg_return_pct": -0.047,
-      "avg_mfe_pct": 4.564,
-      "avg_mae_pct": -3.387
+      "win_rate": 47.0,
+      "avg_return_pct": -0.321,
+      "avg_mfe_pct": 4.499,
+      "avg_mae_pct": -3.629
     },
     "48h": {
-      "observed": 95,
-      "wins": 49,
+      "observed": 96,
+      "wins": 50,
       "losses": 46,
       "flats": 0,
-      "win_rate": 51.58,
-      "avg_return_pct": 1.321,
-      "avg_mfe_pct": 6.465,
-      "avg_mae_pct": -4.305
+      "win_rate": 52.08,
+      "avg_return_pct": 1.339,
+      "avg_mfe_pct": 6.601,
+      "avg_mae_pct": -4.271
     }
   },
   "by_symbol": {
@@ -113,11 +113,11 @@
     "ETHUSDT": {
       "signals": 11,
       "24h": {
-        "observed": 10,
+        "observed": 11,
         "wins": 4,
-        "losses": 6,
-        "win_rate": 40.0,
-        "avg_return_pct": -1.321
+        "losses": 7,
+        "win_rate": 36.36,
+        "avg_return_pct": -2.248
       },
       "48h": {
         "observed": 10,
@@ -164,11 +164,11 @@
     "DOGEUSDT": {
       "signals": 10,
       "24h": {
-        "observed": 9,
+        "observed": 10,
         "wins": 4,
-        "losses": 5,
-        "win_rate": 44.44,
-        "avg_return_pct": -0.606
+        "losses": 6,
+        "win_rate": 40.0,
+        "avg_return_pct": -2.151
       },
       "48h": {
         "observed": 9,
@@ -188,11 +188,11 @@
         "avg_return_pct": 0.06
       },
       "48h": {
-        "observed": 10,
-        "wins": 5,
+        "observed": 11,
+        "wins": 6,
         "losses": 5,
-        "win_rate": 50.0,
-        "avg_return_pct": -0.032
+        "win_rate": 54.55,
+        "avg_return_pct": 0.245
       }
     },
     "LINKUSDT": {

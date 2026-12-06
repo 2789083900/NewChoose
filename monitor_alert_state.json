@@ -1,20 +1,12 @@
 {
-  "status": "stale",
-  "checked_at_epoch": 1796554745,
-  "health_age_seconds": 12836,
-  "perpetual_age_seconds": 12702,
-  "failed_components": [
-    "ordinary_monitor",
-    "perpetual_shadow"
-  ],
-  "advisory_components": [
-    "notifications"
-  ],
-  "ordinary_state": "heartbeat_stale",
-  "ordinary_reasons": [
-    "heartbeat_stale",
-    "notification_degraded"
-  ],
+  "status": "healthy",
+  "checked_at_epoch": 1796576810,
+  "health_age_seconds": 185,
+  "perpetual_age_seconds": 26,
+  "failed_components": [],
+  "advisory_components": [],
+  "ordinary_state": "idle",
+  "ordinary_reasons": [],
   "risk_tier_status": "healthy",
   "risk_tier_signature": "healthy||",
   "risk_tier_degraded_symbols": [],

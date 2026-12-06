@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06 17:03:47",
+  "generated_at": "2026-12-06 23:19:09",
   "total_signals": 59,
-  "pending_signals": 5,
+  "pending_signals": 2,
   "horizons": {
     "24h": {
       "observed": 59,
@@ -14,14 +14,14 @@
       "avg_mae_pct": -3.174
     },
     "48h": {
-      "observed": 54,
-      "wins": 32,
+      "observed": 57,
+      "wins": 35,
       "losses": 22,
       "flats": 0,
-      "win_rate": 59.26,
-      "avg_return_pct": 0.647,
-      "avg_mfe_pct": 6.008,
-      "avg_mae_pct": -3.759
+      "win_rate": 61.4,
+      "avg_return_pct": 0.771,
+      "avg_mfe_pct": 6.573,
+      "avg_mae_pct": -3.594
     }
   },
   "by_symbol": {
@@ -35,11 +35,11 @@
         "avg_return_pct": 2.169
       },
       "48h": {
-        "observed": 7,
-        "wins": 5,
+        "observed": 8,
+        "wins": 6,
         "losses": 2,
-        "win_rate": 71.43,
-        "avg_return_pct": 2.595
+        "win_rate": 75.0,
+        "avg_return_pct": 2.829
       }
     },
     "BTCUSDT": {
@@ -52,11 +52,11 @@
         "avg_return_pct": 1.44
       },
       "48h": {
-        "observed": 8,
-        "wins": 5,
+        "observed": 9,
+        "wins": 6,
         "losses": 3,
-        "win_rate": 62.5,
-        "avg_return_pct": 1.488
+        "win_rate": 66.67,
+        "avg_return_pct": 1.798
       }
     },
     "LINKUSDT": {
@@ -86,11 +86,11 @@
         "avg_return_pct": 0.959
       },
       "48h": {
-        "observed": 6,
-        "wins": 4,
+        "observed": 7,
+        "wins": 5,
         "losses": 2,
-        "win_rate": 66.67,
-        "avg_return_pct": -0.113
+        "win_rate": 71.43,
+        "avg_return_pct": -0.062
       }
     },
     "AVAXUSDT": {

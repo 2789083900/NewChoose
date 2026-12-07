@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07 07:59:03",
+  "generated_at": "2026-12-07 21:49:47",
   "total_signals": 59,
-  "pending_signals": 2,
+  "pending_signals": 0,
   "horizons": {
     "24h": {
       "observed": 59,
@@ -14,14 +14,14 @@
       "avg_mae_pct": -3.174
     },
     "48h": {
-      "observed": 57,
+      "observed": 59,
       "wins": 35,
-      "losses": 22,
+      "losses": 24,
       "flats": 0,
-      "win_rate": 61.4,
-      "avg_return_pct": 0.771,
-      "avg_mfe_pct": 6.573,
-      "avg_mae_pct": -3.594
+      "win_rate": 59.32,
+      "avg_return_pct": 0.21,
+      "avg_mfe_pct": 6.395,
+      "avg_mae_pct": -4.117
     }
   },
   "by_symbol": {
@@ -120,11 +120,11 @@
         "avg_return_pct": -2.449
       },
       "48h": {
-        "observed": 7,
+        "observed": 8,
         "wins": 4,
-        "losses": 3,
-        "win_rate": 57.14,
-        "avg_return_pct": -0.379
+        "losses": 4,
+        "win_rate": 50.0,
+        "avg_return_pct": -2.13
       }
     },
     "PEPEUSDT": {
@@ -188,11 +188,11 @@
         "avg_return_pct": -2.632
       },
       "48h": {
-        "observed": 5,
+        "observed": 6,
         "wins": 3,
-        "losses": 2,
-        "win_rate": 60.0,
-        "avg_return_pct": 2.364
+        "losses": 3,
+        "win_rate": 50.0,
+        "avg_return_pct": -0.887
       }
     },
     "XRPUSDT": {

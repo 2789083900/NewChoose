@@ -375,7 +375,7 @@
   "LINKUSDT|4h|turtle|system1": "none",
   "AVAXUSDT|4h|turtle|system1": "none",
   "SUIUSDT|4h|turtle|system1": "none",
-  "PEPEUSDT|4h|turtle|system1": "long",
+  "PEPEUSDT|4h|turtle|system1": "none",
   "AVAXUSDT|4h|turtle|system1|blocked": false,
   "ETHUSDT|4h|turtle|system1|blocked": false,
   "BTCUSDT|4h|turtle|system1|blocked": false,

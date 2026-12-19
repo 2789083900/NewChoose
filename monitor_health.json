@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-19 02:05:01",
+  "updated_at": "2026-12-19 07:50:22",
   "scan": {
-    "run_id": "f237e47b76e0",
+    "run_id": "84ee917b53a7",
     "expected_markets": 11,
     "configured_markets": 12,
     "disabled_markets": 1,
@@ -15,89 +15,17 @@
     "failed_markets": 0,
     "coverage_pct": 100.0,
     "minimum_coverage_pct": 80.0,
-    "latest_bar_time": 1797624000000,
+    "latest_bar_time": 1797638400000,
     "freshness_schema_version": 2,
     "market_freshness": [
       {
-        "symbol": "SOLUSDT",
-        "interval": "4h",
-        "bar_open_epoch_ms": 1797624000000,
-        "interval_ms": 14400000,
-        "scope": "formal_spot",
-        "bar_close_epoch_ms": 1797638400000,
-        "age_since_close_minutes": 125.0,
-        "missing_closed_bars": 0,
-        "closed_bar_overdue_minutes": 0.0,
-        "status": "fresh"
-      },
-      {
-        "symbol": "BTCUSDT",
-        "interval": "4h",
-        "bar_open_epoch_ms": 1797624000000,
-        "interval_ms": 14400000,
-        "scope": "formal_spot",
-        "bar_close_epoch_ms": 1797638400000,
-        "age_since_close_minutes": 125.0,
-        "missing_closed_bars": 0,
-        "closed_bar_overdue_minutes": 0.0,
-        "status": "fresh"
-      },
-      {
-        "symbol": "BNBUSDT",
-        "interval": "4h",
-        "bar_open_epoch_ms": 1797624000000,
-        "interval_ms": 14400000,
-        "scope": "formal_spot",
-        "bar_close_epoch_ms": 1797638400000,
-        "age_since_close_minutes": 125.0,
-        "missing_closed_bars": 0,
-        "closed_bar_overdue_minutes": 0.0,
-        "status": "fresh"
-      },
-      {
         "symbol": "ETHUSDT",
         "interval": "4h",
-        "bar_open_epoch_ms": 1797624000000,
+        "bar_open_epoch_ms": 1797638400000,
         "interval_ms": 14400000,
         "scope": "formal_spot",
-        "bar_close_epoch_ms": 1797638400000,
-        "age_since_close_minutes": 125.0,
-        "missing_closed_bars": 0,
-        "closed_bar_overdue_minutes": 0.0,
-        "status": "fresh"
-      },
-      {
-        "symbol": "XRPUSDT",
-        "interval": "4h",
-        "bar_open_epoch_ms": 1797624000000,
-        "interval_ms": 14400000,
-        "scope": "formal_spot",
-        "bar_close_epoch_ms": 1797638400000,
-        "age_since_close_minutes": 125.0,
-        "missing_closed_bars": 0,
-        "closed_bar_overdue_minutes": 0.0,
-        "status": "fresh"
-      },
-      {
-        "symbol": "AVAXUSDT",
-        "interval": "4h",
-        "bar_open_epoch_ms": 1797624000000,
-        "interval_ms": 14400000,
-        "scope": "formal_spot",
-        "bar_close_epoch_ms": 1797638400000,
-        "age_since_close_minutes": 125.0,
-        "missing_closed_bars": 0,
-        "closed_bar_overdue_minutes": 0.0,
-        "status": "fresh"
-      },
-      {
-        "symbol": "LINKUSDT",
-        "interval": "4h",
-        "bar_open_epoch_ms": 1797624000000,
-        "interval_ms": 14400000,
-        "scope": "formal_spot",
-        "bar_close_epoch_ms": 1797638400000,
-        "age_since_close_minutes": 125.0,
+        "bar_close_epoch_ms": 1797652800000,
+        "age_since_close_minutes": 230.4,
         "missing_closed_bars": 0,
         "closed_bar_overdue_minutes": 0.0,
         "status": "fresh"
@@ -105,11 +33,35 @@
       {
         "symbol": "ADAUSDT",
         "interval": "4h",
-        "bar_open_epoch_ms": 1797624000000,
+        "bar_open_epoch_ms": 1797638400000,
         "interval_ms": 14400000,
         "scope": "formal_spot",
-        "bar_close_epoch_ms": 1797638400000,
-        "age_since_close_minutes": 125.0,
+        "bar_close_epoch_ms": 1797652800000,
+        "age_since_close_minutes": 230.4,
+        "missing_closed_bars": 0,
+        "closed_bar_overdue_minutes": 0.0,
+        "status": "fresh"
+      },
+      {
+        "symbol": "XRPUSDT",
+        "interval": "4h",
+        "bar_open_epoch_ms": 1797638400000,
+        "interval_ms": 14400000,
+        "scope": "formal_spot",
+        "bar_close_epoch_ms": 1797652800000,
+        "age_since_close_minutes": 230.4,
+        "missing_closed_bars": 0,
+        "closed_bar_overdue_minutes": 0.0,
+        "status": "fresh"
+      },
+      {
+        "symbol": "LINKUSDT",
+        "interval": "4h",
+        "bar_open_epoch_ms": 1797638400000,
+        "interval_ms": 14400000,
+        "scope": "formal_spot",
+        "bar_close_epoch_ms": 1797652800000,
+        "age_since_close_minutes": 230.4,
         "missing_closed_bars": 0,
         "closed_bar_overdue_minutes": 0.0,
         "status": "fresh"
@@ -117,11 +69,23 @@
       {
         "symbol": "SUIUSDT",
         "interval": "4h",
-        "bar_open_epoch_ms": 1797624000000,
+        "bar_open_epoch_ms": 1797638400000,
         "interval_ms": 14400000,
         "scope": "formal_spot",
-        "bar_close_epoch_ms": 1797638400000,
-        "age_since_close_minutes": 125.0,
+        "bar_close_epoch_ms": 1797652800000,
+        "age_since_close_minutes": 230.4,
+        "missing_closed_bars": 0,
+        "closed_bar_overdue_minutes": 0.0,
+        "status": "fresh"
+      },
+      {
+        "symbol": "AVAXUSDT",
+        "interval": "4h",
+        "bar_open_epoch_ms": 1797638400000,
+        "interval_ms": 14400000,
+        "scope": "formal_spot",
+        "bar_close_epoch_ms": 1797652800000,
+        "age_since_close_minutes": 230.4,
         "missing_closed_bars": 0,
         "closed_bar_overdue_minutes": 0.0,
         "status": "fresh"
@@ -129,11 +93,47 @@
       {
         "symbol": "DOGEUSDT",
         "interval": "4h",
-        "bar_open_epoch_ms": 1797624000000,
+        "bar_open_epoch_ms": 1797638400000,
         "interval_ms": 14400000,
         "scope": "formal_spot",
-        "bar_close_epoch_ms": 1797638400000,
-        "age_since_close_minutes": 125.0,
+        "bar_close_epoch_ms": 1797652800000,
+        "age_since_close_minutes": 230.4,
+        "missing_closed_bars": 0,
+        "closed_bar_overdue_minutes": 0.0,
+        "status": "fresh"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "4h",
+        "bar_open_epoch_ms": 1797638400000,
+        "interval_ms": 14400000,
+        "scope": "formal_spot",
+        "bar_close_epoch_ms": 1797652800000,
+        "age_since_close_minutes": 230.4,
+        "missing_closed_bars": 0,
+        "closed_bar_overdue_minutes": 0.0,
+        "status": "fresh"
+      },
+      {
+        "symbol": "SOLUSDT",
+        "interval": "4h",
+        "bar_open_epoch_ms": 1797638400000,
+        "interval_ms": 14400000,
+        "scope": "formal_spot",
+        "bar_close_epoch_ms": 1797652800000,
+        "age_since_close_minutes": 230.4,
+        "missing_closed_bars": 0,
+        "closed_bar_overdue_minutes": 0.0,
+        "status": "fresh"
+      },
+      {
+        "symbol": "BNBUSDT",
+        "interval": "4h",
+        "bar_open_epoch_ms": 1797638400000,
+        "interval_ms": 14400000,
+        "scope": "formal_spot",
+        "bar_close_epoch_ms": 1797652800000,
+        "age_since_close_minutes": 230.4,
         "missing_closed_bars": 0,
         "closed_bar_overdue_minutes": 0.0,
         "status": "fresh"
@@ -141,11 +141,11 @@
       {
         "symbol": "PEPEUSDT",
         "interval": "4h",
-        "bar_open_epoch_ms": 1797624000000,
+        "bar_open_epoch_ms": 1797638400000,
         "interval_ms": 14400000,
         "scope": "formal_spot",
-        "bar_close_epoch_ms": 1797638400000,
-        "age_since_close_minutes": 125.0,
+        "bar_close_epoch_ms": 1797652800000,
+        "age_since_close_minutes": 230.4,
         "missing_closed_bars": 0,
         "closed_bar_overdue_minutes": 0.0,
         "status": "fresh"
@@ -153,11 +153,11 @@
     ],
     "data_freshness_status": "fresh",
     "data_lag_basis": "max_age_since_confirmed_bar_close; not transport_delay",
-    "data_lag_minutes": 125.0,
+    "data_lag_minutes": 230.4,
     "max_closed_bar_overdue_minutes": 0.0,
-    "data_reference_close_epoch_ms": 1797638400000,
+    "data_reference_close_epoch_ms": 1797652800000,
     "data_freshness_scope": "formal_spot_scan",
-    "candidate_signals": 0,
+    "candidate_signals": 1,
     "capacity_rejected": 0,
     "providers": [
       "binance-history"
@@ -165,12 +165,12 @@
     "failures": []
   },
   "push": {
-    "attempted": 1,
+    "attempted": 0,
     "failed": 0,
     "failures": []
   },
-  "status": "ok",
-  "updated_at_epoch": 1797645901,
+  "status": "degraded",
+  "updated_at_epoch": 1797666622,
   "portfolio": {
     "open_trades": 0,
     "awaiting_fill": 0,
@@ -206,10 +206,11 @@
     "system_status": "degraded",
     "action_required": true,
     "action_reasons": [
+      "信号过期未发送 1 条（非渠道失败）",
       "正式样本统计过期或损坏"
     ],
-    "data_time": "2026-12-19 08:00:00 北京",
-    "data_lag_minutes": 125.0,
+    "data_time": "2026-12-19 12:00:00 北京",
+    "data_lag_minutes": 230.4,
     "data_lag_basis": "max_age_since_confirmed_bar_close; not transport_delay",
     "data_freshness_status": "fresh",
     "max_closed_bar_overdue_minutes": 0.0,
@@ -219,7 +220,7 @@
       "pending_signals": 0,
       "closed_trades": 9,
       "open_trades": 0,
-      "tracking_generated_at": "2026-12-18 22:44:33",
+      "tracking_generated_at": "2026-12-19 02:05:04",
       "trade_stats_generated_at": "2026-11-21 17:27:07",
       "sources": {
         "tracking_stats": "ok",
@@ -235,7 +236,7 @@
     },
     "notifications": {
       "round_failed": 0,
-      "expired_signals": 0,
+      "expired_signals": 1,
       "expired_notifications": 0,
       "channel_attempts": 0,
       "channel_failures": 0,
@@ -246,14 +247,16 @@
       "open_trades": 0,
       "awaiting_fill": 0
     },
-    "run_id": "f237e47b76e0"
+    "run_id": "84ee917b53a7"
   },
   "notification_summary": {
     "round_failed": 0,
-    "expired_signals": 0,
+    "expired_signals": 1,
     "expired_notifications": 0,
-    "channel_attempts": 1,
+    "channel_attempts": 0,
     "channel_failures": 0
   },
-  "health_reasons": []
+  "health_reasons": [
+    "signals_expired_before_dispatch"
+  ]
 }

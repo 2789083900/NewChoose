@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-19T02:07:12Z",
+  "generated_at_utc": "2026-12-19T07:52:32Z",
   "market_type": "linear_perpetual",
   "research_only": true,
   "provider": "auto",
@@ -8,10 +8,10 @@
   "provider_failure_threshold": 1,
   "market_data_max_lag_intervals": 1.05,
   "research_data_mode": "price_only_research",
-  "equity": 9622.25035721,
-  "marked_equity": 12145.87649721,
-  "unrealized_pnl": 2523.62614,
-  "max_drawdown_pct": 7.5279,
+  "equity": 9622.49149547,
+  "marked_equity": 11966.58582547,
+  "unrealized_pnl": 2344.09433,
+  "max_drawdown_pct": 7.558,
   "open_count": 2,
   "pending_entry_count": 0,
   "closed_count": 5,
@@ -182,13 +182,13 @@
           "tdMode": "isolated",
           "instFamily": "BTC-USDT"
         },
-        "retrieved_at_epoch_ms": 1797633949937,
+        "retrieved_at_epoch_ms": 1797666689639,
         "tier_version": "5902a976be77b92a",
         "native_cap_unit": "contracts",
         "normalized_cap_unit": "base_asset",
         "contract_value": 0.01,
-        "cache_age_minutes": 200.31,
-        "cache_status": "fresh_cache",
+        "cache_status": "live_refresh",
+        "cache_age_minutes": 0.0,
         "refresh_error_category": null,
         "scope": "provider_symbol_official_snapshot",
         "provider": "okx",
@@ -202,13 +202,13 @@
           "tdMode": "isolated",
           "instFamily": "ETH-USDT"
         },
-        "retrieved_at_epoch_ms": 1797634024655,
+        "retrieved_at_epoch_ms": 1797666752660,
         "tier_version": "4dc57b2e1645e057",
         "native_cap_unit": "contracts",
         "normalized_cap_unit": "base_asset",
         "contract_value": 0.1,
-        "cache_age_minutes": 200.13,
-        "cache_status": "fresh_cache",
+        "cache_status": "live_refresh",
+        "cache_age_minutes": 0.0,
         "refresh_error_category": null,
         "scope": "provider_symbol_official_snapshot",
         "provider": "okx",
@@ -234,9 +234,9 @@
   "sample_remaining_to_preferred": 45,
   "sample_next_milestone": "minimum_goal",
   "sample_reliability": "insufficient_sample",
-  "run_count": 404,
+  "run_count": 405,
   "consecutive_unavailable_runs": 0,
-  "last_success_at_epoch_ms": 1797646032588,
+  "last_success_at_epoch_ms": 1797666752690,
   "data_status": "degraded",
   "last_successful_symbols": [
     "BTCUSDT",
@@ -246,16 +246,16 @@
     "BTCUSDT": {
       "status": "healthy",
       "component_errors": {},
-      "data_lag_minutes": 126.07,
-      "market_data_lag_minutes": 126.07,
+      "data_lag_minutes": 471.4,
+      "market_data_lag_minutes": 231.4,
       "market_data_max_lag_minutes": 252.0,
       "market_data_freshness": "fresh",
       "market_data_component_lag_minutes": {
-        "contract_klines": 126.07,
-        "mark_price_klines": 126.07,
-        "index_price_klines": 126.07
+        "contract_klines": 231.4,
+        "mark_price_klines": 231.4,
+        "index_price_klines": 231.4
       },
-      "latest_market_time": 1797638400000,
+      "latest_market_time": 1797652800000,
       "signal_status": "position_open",
       "signal_diagnostic": null,
       "market_state": {
@@ -263,15 +263,15 @@
         "risk_multiplier": 0.5,
         "flags": [],
         "metrics": {
-          "move_pct": 0.5804,
-          "trend_efficiency": 0.0264,
+          "move_pct": 5.9404,
+          "trend_efficiency": 0.2628,
           "atr_method": "wilder_true_range",
-          "atr_current": 0.02463536,
-          "atr_prior": 0.02431833,
-          "atr_ratio": 1.013,
-          "basis_pct": -0.048753,
+          "atr_current": 0.02467947,
+          "atr_prior": 0.02434843,
+          "atr_ratio": 1.0136,
+          "basis_pct": -0.044104,
           "funding_rate": 5.62211578014e-05,
-          "oi_change_pct": 0.2722
+          "oi_change_pct": 1.9378
         }
       },
       "provider": "okx",
@@ -279,9 +279,9 @@
         {
           "provider": "binance",
           "status": "error",
-          "latency_ms": 58970.48,
+          "latency_ms": 57915.26,
           "error": "provider mismatch for open perpetual trade: bound=['okx'], snapshot=binance",
-          "consecutive_failures": 179,
+          "consecutive_failures": 180,
           "component_errors": {
             "contract_klines": "EmptyResponse: status=202; content_type=text/html; charset=UTF-8; response_length=0; attempts=4; endpoint=fapi2.binance.com/fapi/v1/klines",
             "mark_price_klines": "EmptyResponse: status=202; content_type=text/html; charset=UTF-8; response_length=0; attempts=4; endpoint=fapi2.binance.com/fapi/v1/markPriceKlines",
@@ -295,38 +295,38 @@
         {
           "provider": "okx",
           "status": "success",
-          "latency_ms": 4753.39,
+          "latency_ms": 5404.48,
           "market_data_freshness": {
             "status": "fresh",
-            "lag_minutes": 126.07,
+            "lag_minutes": 231.4,
             "max_lag_minutes": 252.0,
             "max_lag_intervals": 1.05,
             "component_lag_minutes": {
-              "contract_klines": 126.07,
-              "mark_price_klines": 126.07,
-              "index_price_klines": 126.07
+              "contract_klines": 231.4,
+              "mark_price_klines": 231.4,
+              "index_price_klines": 231.4
             }
           }
         }
       ],
       "provider_switch_reason": "fallback_after_1_failure(s)",
-      "provider_latency_ms": 4753.39,
+      "provider_latency_ms": 5404.48,
       "position_status": "normal",
       "reconciliation_uncertain": false,
       "risk_tier_health": {
         "provider": "okx",
         "scope": "provider_symbol_official_snapshot",
-        "status": "fresh_cache",
-        "cache_status": "fresh_cache",
-        "cache_age_minutes": 200.31,
+        "status": "live_refresh",
+        "cache_status": "live_refresh",
+        "cache_age_minutes": 0.0,
         "cache_ttl_minutes": 360.0,
         "cache_max_stale_minutes": 1440.0,
-        "remaining_stale_minutes": 1239.69,
+        "remaining_stale_minutes": 1440.0,
         "expiry_risk": "normal",
         "consecutive_refresh_failures": 0,
-        "last_checked_at_epoch_ms": 1797645968688,
+        "last_checked_at_epoch_ms": 1797666689652,
         "last_refresh_failure_at_epoch_ms": null,
-        "retrieved_at_epoch_ms": 1797633949937,
+        "retrieved_at_epoch_ms": 1797666689639,
         "tier_version": "5902a976be77b92a",
         "tier_checksum": "5902a976be77b92a35b03cd9ff611d4cba1bc1eb65420477a655a93d81f419a8",
         "refresh_error_category": null
@@ -335,16 +335,16 @@
     "ETHUSDT": {
       "status": "healthy",
       "component_errors": {},
-      "data_lag_minutes": 127.12,
-      "market_data_lag_minutes": 127.12,
+      "data_lag_minutes": 472.46,
+      "market_data_lag_minutes": 232.46,
       "market_data_max_lag_minutes": 252.0,
       "market_data_freshness": "fresh",
       "market_data_component_lag_minutes": {
-        "contract_klines": 127.12,
-        "mark_price_klines": 127.12,
-        "index_price_klines": 127.12
+        "contract_klines": 232.46,
+        "mark_price_klines": 232.46,
+        "index_price_klines": 232.46
       },
-      "latest_market_time": 1797638400000,
+      "latest_market_time": 1797652800000,
       "signal_status": "position_open",
       "signal_diagnostic": null,
       "market_state": {
@@ -352,15 +352,15 @@
         "risk_multiplier": 0.5,
         "flags": [],
         "metrics": {
-          "move_pct": 7.6317,
-          "trend_efficiency": 0.2343,
+          "move_pct": 12.8255,
+          "trend_efficiency": 0.3737,
           "atr_method": "wilder_true_range",
-          "atr_current": 0.02803307,
-          "atr_prior": 0.02544772,
-          "atr_ratio": 1.1016,
-          "basis_pct": -0.053431,
+          "atr_current": 0.02839535,
+          "atr_prior": 0.02574738,
+          "atr_ratio": 1.1028,
+          "basis_pct": -0.051336,
           "funding_rate": 2.42720107148e-05,
-          "oi_change_pct": -2.1625
+          "oi_change_pct": 2.9478
         }
       },
       "provider": "okx",
@@ -368,9 +368,9 @@
         {
           "provider": "binance",
           "status": "error",
-          "latency_ms": 58600.06,
+          "latency_ms": 57910.27,
           "error": "provider mismatch for open perpetual trade: bound=['okx'], snapshot=binance",
-          "consecutive_failures": 179,
+          "consecutive_failures": 180,
           "component_errors": {
             "contract_klines": "EmptyResponse: status=202; content_type=text/html; charset=UTF-8; response_length=0; attempts=4; endpoint=fapi2.binance.com/fapi/v1/klines",
             "mark_price_klines": "EmptyResponse: status=202; content_type=text/html; charset=UTF-8; response_length=0; attempts=4; endpoint=fapi2.binance.com/fapi/v1/markPriceKlines",
@@ -384,38 +384,38 @@
         {
           "provider": "okx",
           "status": "success",
-          "latency_ms": 5224.81,
+          "latency_ms": 5080.47,
           "market_data_freshness": {
             "status": "fresh",
-            "lag_minutes": 127.12,
+            "lag_minutes": 232.46,
             "max_lag_minutes": 252.0,
             "max_lag_intervals": 1.05,
             "component_lag_minutes": {
-              "contract_klines": 127.12,
-              "mark_price_klines": 127.12,
-              "index_price_klines": 127.12
+              "contract_klines": 232.46,
+              "mark_price_klines": 232.46,
+              "index_price_klines": 232.46
             }
           }
         }
       ],
       "provider_switch_reason": "fallback_after_1_failure(s)",
-      "provider_latency_ms": 5224.81,
+      "provider_latency_ms": 5080.47,
       "position_status": "normal",
       "reconciliation_uncertain": false,
       "risk_tier_health": {
         "provider": "okx",
         "scope": "provider_symbol_official_snapshot",
-        "status": "fresh_cache",
-        "cache_status": "fresh_cache",
-        "cache_age_minutes": 200.13,
+        "status": "live_refresh",
+        "cache_status": "live_refresh",
+        "cache_age_minutes": 0.0,
         "cache_ttl_minutes": 360.0,
         "cache_max_stale_minutes": 1440.0,
-        "remaining_stale_minutes": 1239.87,
+        "remaining_stale_minutes": 1440.0,
         "expiry_risk": "normal",
         "consecutive_refresh_failures": 0,
-        "last_checked_at_epoch_ms": 1797646032559,
+        "last_checked_at_epoch_ms": 1797666752673,
         "last_refresh_failure_at_epoch_ms": null,
-        "retrieved_at_epoch_ms": 1797634024655,
+        "retrieved_at_epoch_ms": 1797666752660,
         "tier_version": "4dc57b2e1645e057",
         "tier_checksum": "4dc57b2e1645e057b01382eed9ba5ae28530473ad1b41a896f0126b5a669ffa0",
         "refresh_error_category": null
@@ -424,32 +424,32 @@
   },
   "provider_health": {
     "BTCUSDT|binance": {
-      "consecutive_failures": 179,
-      "last_failure_at_epoch_ms": 1797645963915,
-      "cooldown_until_epoch_ms": 1797646863915,
+      "consecutive_failures": 180,
+      "last_failure_at_epoch_ms": 1797666684235,
+      "cooldown_until_epoch_ms": 1797667584236,
       "last_success_at_epoch_ms": 1792682142127,
-      "last_latency_ms": 58970.48
+      "last_latency_ms": 57915.26
     },
     "BTCUSDT|okx": {
       "consecutive_failures": 0,
       "last_failure_at_epoch_ms": 1789465072726,
       "cooldown_until_epoch_ms": 0,
-      "last_success_at_epoch_ms": 1797645968716,
-      "last_latency_ms": 4753.39
+      "last_success_at_epoch_ms": 1797666689670,
+      "last_latency_ms": 5404.48
     },
     "ETHUSDT|binance": {
-      "consecutive_failures": 179,
-      "last_failure_at_epoch_ms": 1797646027316,
-      "cooldown_until_epoch_ms": 1797646927316,
+      "consecutive_failures": 180,
+      "last_failure_at_epoch_ms": 1797666747581,
+      "cooldown_until_epoch_ms": 1797667647581,
       "last_success_at_epoch_ms": 1792682144695,
-      "last_latency_ms": 58600.06
+      "last_latency_ms": 57910.27
     },
     "ETHUSDT|okx": {
       "consecutive_failures": 0,
       "last_failure_at_epoch_ms": 1789465087597,
       "cooldown_until_epoch_ms": 0,
-      "last_success_at_epoch_ms": 1797646032588,
-      "last_latency_ms": 5224.81
+      "last_success_at_epoch_ms": 1797666752690,
+      "last_latency_ms": 5080.47
     }
   },
   "risk_tier_health": {
@@ -458,17 +458,17 @@
       "BTCUSDT": {
         "provider": "okx",
         "scope": "provider_symbol_official_snapshot",
-        "status": "fresh_cache",
-        "cache_status": "fresh_cache",
-        "cache_age_minutes": 201.38,
+        "status": "live_refresh",
+        "cache_status": "live_refresh",
+        "cache_age_minutes": 1.05,
         "cache_ttl_minutes": 360.0,
         "cache_max_stale_minutes": 1440.0,
-        "remaining_stale_minutes": 1238.62,
+        "remaining_stale_minutes": 1438.95,
         "expiry_risk": "normal",
         "consecutive_refresh_failures": 0,
-        "last_checked_at_epoch_ms": 1797645968688,
+        "last_checked_at_epoch_ms": 1797666689652,
         "last_refresh_failure_at_epoch_ms": null,
-        "retrieved_at_epoch_ms": 1797633949937,
+        "retrieved_at_epoch_ms": 1797666689639,
         "tier_version": "5902a976be77b92a",
         "tier_checksum": "5902a976be77b92a35b03cd9ff611d4cba1bc1eb65420477a655a93d81f419a8",
         "refresh_error_category": null
@@ -476,17 +476,17 @@
       "ETHUSDT": {
         "provider": "okx",
         "scope": "provider_symbol_official_snapshot",
-        "status": "fresh_cache",
-        "cache_status": "fresh_cache",
-        "cache_age_minutes": 200.13,
+        "status": "live_refresh",
+        "cache_status": "live_refresh",
+        "cache_age_minutes": 0.0,
         "cache_ttl_minutes": 360.0,
         "cache_max_stale_minutes": 1440.0,
-        "remaining_stale_minutes": 1239.87,
+        "remaining_stale_minutes": 1440.0,
         "expiry_risk": "normal",
         "consecutive_refresh_failures": 0,
-        "last_checked_at_epoch_ms": 1797646032559,
+        "last_checked_at_epoch_ms": 1797666752673,
         "last_refresh_failure_at_epoch_ms": null,
-        "retrieved_at_epoch_ms": 1797634024655,
+        "retrieved_at_epoch_ms": 1797666752660,
         "tier_version": "4dc57b2e1645e057",
         "tier_checksum": "4dc57b2e1645e057b01382eed9ba5ae28530473ad1b41a896f0126b5a669ffa0",
         "refresh_error_category": null
@@ -499,7 +499,7 @@
     "degraded_symbols": [],
     "unavailable_symbols": [],
     "max_consecutive_refresh_failures": 0,
-    "minimum_remaining_stale_minutes": 1238.62
+    "minimum_remaining_stale_minutes": 1438.95
   },
   "provider_redundancy": {
     "status": "degraded_redundancy",
@@ -704,8 +704,8 @@
   "reconciliation_uncertain_count": 0,
   "data_unavailable_hold_symbols": [],
   "market_time_by_symbol": {
-    "BTCUSDT": 1797638400000,
-    "ETHUSDT": 1797638400000
+    "BTCUSDT": 1797652800000,
+    "ETHUSDT": 1797652800000
   },
   "market_state_by_symbol": {
     "BTCUSDT": {
@@ -713,15 +713,15 @@
       "risk_multiplier": 0.5,
       "flags": [],
       "metrics": {
-        "move_pct": 0.5804,
-        "trend_efficiency": 0.0264,
+        "move_pct": 5.9404,
+        "trend_efficiency": 0.2628,
         "atr_method": "wilder_true_range",
-        "atr_current": 0.02463536,
-        "atr_prior": 0.02431833,
-        "atr_ratio": 1.013,
-        "basis_pct": -0.048753,
+        "atr_current": 0.02467947,
+        "atr_prior": 0.02434843,
+        "atr_ratio": 1.0136,
+        "basis_pct": -0.044104,
         "funding_rate": 5.62211578014e-05,
-        "oi_change_pct": 0.2722
+        "oi_change_pct": 1.9378
       }
     },
     "ETHUSDT": {
@@ -729,15 +729,15 @@
       "risk_multiplier": 0.5,
       "flags": [],
       "metrics": {
-        "move_pct": 7.6317,
-        "trend_efficiency": 0.2343,
+        "move_pct": 12.8255,
+        "trend_efficiency": 0.3737,
         "atr_method": "wilder_true_range",
-        "atr_current": 0.02803307,
-        "atr_prior": 0.02544772,
-        "atr_ratio": 1.1016,
-        "basis_pct": -0.053431,
+        "atr_current": 0.02839535,
+        "atr_prior": 0.02574738,
+        "atr_ratio": 1.1028,
+        "basis_pct": -0.051336,
         "funding_rate": 2.42720107148e-05,
-        "oi_change_pct": -2.1625
+        "oi_change_pct": 2.9478
       }
     }
   },
@@ -747,19 +747,19 @@
   ],
   "stale_symbols": [],
   "cached_symbols": [],
-  "max_data_lag_minutes": 127.12,
-  "max_market_data_lag_minutes": 127.12,
+  "max_data_lag_minutes": 472.46,
+  "max_market_data_lag_minutes": 232.46,
   "rejected_count": 0,
   "wins": 0,
   "losses": 5,
   "win_rate": 0.0,
   "net_pnl": -381.98707279,
-  "funding_cashflow": 6.06325766,
-  "funding_settlement_count": 252,
-  "funding_mark_estimated_count": 252,
+  "funding_cashflow": 6.30439592,
+  "funding_settlement_count": 254,
+  "funding_mark_estimated_count": 254,
   "funding_mark_unavailable_count": 0,
   "funding_mark_sources": {
-    "prior_closed_mark_candle": 252
+    "prior_closed_mark_candle": 254
   },
   "funding_mark_estimated_pct": 100.0,
   "funding_to_gross_pnl_pct": 1.1362,
@@ -777,8 +777,8 @@
     "ETHUSDT"
   ],
   "successful_market_times": {
-    "BTCUSDT": 1797638400000,
-    "ETHUSDT": 1797638400000
+    "BTCUSDT": 1797652800000,
+    "ETHUSDT": 1797652800000
   },
   "notification_deliveries": [],
   "notification_history_count": 24

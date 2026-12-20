@@ -9063,7 +9063,18 @@
     "notification_event_id": null,
     "status": "diagnostic_expired",
     "horizons": {
-      "24h": null,
+      "24h": {
+        "entry_price": 4.143e-06,
+        "entry_model": "next_bar_open",
+        "mfe_pct": 3.683,
+        "mae_pct": -2.752,
+        "final_return_pct": -1.617,
+        "final_price": 4.076e-06,
+        "outcome": "LOSS",
+        "observed_until": 1797739200000,
+        "observed_at": "2026-12-20 06:14:07",
+        "provider": "okx"
+      },
       "48h": null
     }
   }

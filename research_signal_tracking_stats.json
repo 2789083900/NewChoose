@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21 02:00:17",
+  "generated_at": "2026-12-21 08:49:06",
   "total_signals": 101,
-  "pending_signals": 1,
+  "pending_signals": 0,
   "horizons": {
     "24h": {
       "observed": 101,
@@ -14,14 +14,14 @@
       "avg_mae_pct": -3.62
     },
     "48h": {
-      "observed": 100,
+      "observed": 101,
       "wins": 52,
-      "losses": 48,
+      "losses": 49,
       "flats": 0,
-      "win_rate": 52.0,
-      "avg_return_pct": 1.057,
-      "avg_mfe_pct": 6.701,
-      "avg_mae_pct": -4.486
+      "win_rate": 51.49,
+      "avg_return_pct": 1.018,
+      "avg_mfe_pct": 6.671,
+      "avg_mae_pct": -4.489
     }
   },
   "by_symbol": {
@@ -86,11 +86,11 @@
         "avg_return_pct": -4.388
       },
       "48h": {
-        "observed": 5,
+        "observed": 6,
         "wins": 2,
-        "losses": 3,
-        "win_rate": 40.0,
-        "avg_return_pct": -3.782
+        "losses": 4,
+        "win_rate": 33.33,
+        "avg_return_pct": -3.639
       }
     },
     "BTCUSDT": {

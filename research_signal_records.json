@@ -9088,5 +9088,73 @@
         "provider": "okx"
       }
     }
+  },
+  {
+    "id": "ETHUSDT|4h|1798185600000|long|system1",
+    "run_id": "c89362de0eff",
+    "symbol": "ETHUSDT",
+    "interval": "4h",
+    "direction": "long",
+    "entry_price": 1604.13,
+    "entry_trigger": 1604.13,
+    "entry_model": "next_bar_open",
+    "signal_bar_time": 1798185600000,
+    "signal_time": "2026-12-25 13:38:13",
+    "timing": {
+      "bar_close_time": "2026-12-25 12:00:00 UTC / 2026-12-25 20:00:00 北京",
+      "bar_close_epoch": 1798200000000,
+      "generated_time": "2026-12-25 13:38:13 UTC / 2026-12-25 21:38:13 北京",
+      "generated_epoch": 1798205893343,
+      "delay_minutes": 98.2,
+      "shadow_entry_deadline": "2026-12-25 12:00:00 UTC / 2026-12-25 20:00:00 北京",
+      "shadow_entry_status": "late",
+      "grace_minutes": 10.0
+    },
+    "dispatch_started_epoch": null,
+    "dispatch_completed_epoch": null,
+    "strategy_type": "turtle",
+    "market_type": "spot",
+    "system": "system1",
+    "n": 38.923804944212314,
+    "provider": "okx",
+    "strategy_version": "turtle_s1_4h_research_v1",
+    "cohort_id": "spot_s1_4h_research_v1",
+    "parameter_snapshot": {
+      "system": "system1",
+      "n": 38.923804944212314,
+      "breakout_trigger": 1604.13,
+      "stop": 1526.2823901115755,
+      "next_add": 1623.5919024721063,
+      "risk_fraction": 0.01,
+      "filters": {
+        "closed_candles_only": true,
+        "higher_timeframe": true,
+        "higher_ema_period": 200,
+        "breakout_buffer_n": 0.1,
+        "require_higher_timeframe": true,
+        "adx_enabled": false,
+        "adx_period": 14,
+        "adx_min": 20,
+        "volume_confirmation": true,
+        "volume_period": 20,
+        "volume_min_ratio": 1.0,
+        "volatility_filter": true,
+        "min_atr_pct": 0.002,
+        "max_atr_pct": 0.12,
+        "anomaly_filter": true,
+        "max_gap_pct": 0.1,
+        "max_range_pct": 0.2,
+        "liquidity_filter": false,
+        "min_quote_volume": 0
+      },
+      "execution_model": "signal_close_next_bar_open"
+    },
+    "notification_status": "expired",
+    "notification_event_id": null,
+    "status": "diagnostic_expired",
+    "horizons": {
+      "24h": null,
+      "48h": null
+    }
   }
 ]

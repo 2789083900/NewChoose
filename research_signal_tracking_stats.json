@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25 05:53:32",
-  "total_signals": 101,
-  "pending_signals": 0,
+  "generated_at": "2026-12-25 13:38:19",
+  "total_signals": 102,
+  "pending_signals": 1,
   "horizons": {
     "24h": {
       "observed": 101,
@@ -111,7 +111,7 @@
       }
     },
     "ETHUSDT": {
-      "signals": 11,
+      "signals": 12,
       "24h": {
         "observed": 11,
         "wins": 4,

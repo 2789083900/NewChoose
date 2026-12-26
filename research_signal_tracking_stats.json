@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-26 05:46:22",
+  "generated_at": "2026-12-26 12:54:52",
   "total_signals": 102,
   "pending_signals": 1,
   "horizons": {
     "24h": {
-      "observed": 101,
+      "observed": 102,
       "wins": 47,
-      "losses": 54,
+      "losses": 55,
       "flats": 0,
-      "win_rate": 46.53,
-      "avg_return_pct": -0.334,
-      "avg_mfe_pct": 4.491,
+      "win_rate": 46.08,
+      "avg_return_pct": -0.353,
+      "avg_mfe_pct": 4.449,
       "avg_mae_pct": -3.62
     },
     "48h": {
@@ -113,11 +113,11 @@
     "ETHUSDT": {
       "signals": 12,
       "24h": {
-        "observed": 11,
+        "observed": 12,
         "wins": 4,
-        "losses": 7,
-        "win_rate": 36.36,
-        "avg_return_pct": -2.248
+        "losses": 8,
+        "win_rate": 33.33,
+        "avg_return_pct": -2.249
       },
       "48h": {
         "observed": 11,

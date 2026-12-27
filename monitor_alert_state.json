@@ -1,12 +1,16 @@
 {
-  "status": "healthy",
-  "checked_at_epoch": 1798404041,
-  "health_age_seconds": 157,
-  "perpetual_age_seconds": 24,
-  "failed_components": [],
+  "status": "stale",
+  "checked_at_epoch": 1798411266,
+  "health_age_seconds": 7381,
+  "perpetual_age_seconds": 7248,
+  "failed_components": [
+    "ordinary_monitor"
+  ],
   "advisory_components": [],
-  "ordinary_state": "idle",
-  "ordinary_reasons": [],
+  "ordinary_state": "heartbeat_stale",
+  "ordinary_reasons": [
+    "heartbeat_stale"
+  ],
   "risk_tier_status": "healthy",
   "risk_tier_signature": "healthy||",
   "risk_tier_degraded_symbols": [],

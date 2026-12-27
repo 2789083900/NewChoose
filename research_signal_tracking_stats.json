@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27 08:45:17",
+  "generated_at": "2026-12-27 16:06:09",
   "total_signals": 102,
-  "pending_signals": 1,
+  "pending_signals": 0,
   "horizons": {
     "24h": {
       "observed": 102,
@@ -14,14 +14,14 @@
       "avg_mae_pct": -3.62
     },
     "48h": {
-      "observed": 101,
+      "observed": 102,
       "wins": 52,
-      "losses": 49,
+      "losses": 50,
       "flats": 0,
-      "win_rate": 51.49,
-      "avg_return_pct": 1.018,
-      "avg_mfe_pct": 6.671,
-      "avg_mae_pct": -4.489
+      "win_rate": 50.98,
+      "avg_return_pct": 1.001,
+      "avg_mfe_pct": 6.608,
+      "avg_mae_pct": -4.48
     }
   },
   "by_symbol": {
@@ -120,11 +120,11 @@
         "avg_return_pct": -2.249
       },
       "48h": {
-        "observed": 11,
+        "observed": 12,
         "wins": 4,
-        "losses": 7,
-        "win_rate": 36.36,
-        "avg_return_pct": -2.099
+        "losses": 8,
+        "win_rate": 33.33,
+        "avg_return_pct": -1.985
       }
     },
     "BNBUSDT": {

@@ -9151,7 +9151,7 @@
     },
     "notification_status": "expired",
     "notification_event_id": null,
-    "status": "diagnostic_expired",
+    "status": "complete",
     "horizons": {
       "24h": {
         "entry_price": 1610.22,
@@ -9165,7 +9165,18 @@
         "observed_at": "2026-12-26 12:54:52",
         "provider": "okx"
       },
-      "48h": null
+      "48h": {
+        "entry_price": 1610.22,
+        "entry_model": "next_bar_open",
+        "mfe_pct": 0.287,
+        "mae_pct": -3.616,
+        "final_return_pct": -0.732,
+        "final_price": 1598.44,
+        "outcome": "LOSS",
+        "observed_until": 1798372800000,
+        "observed_at": "2026-12-27 16:06:09",
+        "provider": "okx"
+      }
     }
   }
 ]
